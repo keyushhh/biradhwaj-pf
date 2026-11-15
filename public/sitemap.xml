@@ -1,9 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://biradhwaj.vercel.app/</loc>
-    <lastmod>2026-08-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<url><loc>https://biradhwaj.vercel.app/</loc></url>
+<url><loc>https://biradhwaj.vercel.app/about</loc></url>
+<url><loc>https://biradhwaj.vercel.app/case-study</loc></url>
+<url><loc>https://biradhwaj.vercel.app/services</loc></url>
+<url><loc>https://biradhwaj.vercel.app/contact</loc></url>
+<url><loc>https://biradhwaj.vercel.app/journal</loc></url>
+<url><loc>https://biradhwaj.vercel.app/playground</loc></url>
+<url><loc>https://biradhwaj.vercel.app/case-study/gridpe</loc></url>
+<url><loc>https://biradhwaj.vercel.app/case-study/esim-crm</loc></url>
+<url><loc>https://biradhwaj.vercel.app/case-study/system-studio</loc></url>
+<url><loc>https://biradhwaj.vercel.app/case-study/design-system</loc></url>
+<url><loc>https://biradhwaj.vercel.app/journal/designing-clear-fintech-flows</loc></url>
+<url><loc>https://biradhwaj.vercel.app/journal/making-dense-crm-screens-readable</loc></url>
+<url><loc>https://biradhwaj.vercel.app/journal/design-tokens-as-shared-language</loc></url>
+<url><loc>https://biradhwaj.vercel.app/journal/prototyping-to-answer-questions</loc></url>
+<url><loc>https://biradhwaj.vercel.app/journal/useful-empty-and-error-states</loc></url>
+<url><loc>https://biradhwaj.vercel.app/journal/designing-for-real-constraints</loc></url>
+<url><loc>https://biradhwaj.vercel.app/journal/from-components-to-systems</loc></url>
+<url><loc>https://biradhwaj.vercel.app/journal/reducing-handoff-drift</loc></url>
 </urlset>

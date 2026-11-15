@@ -1,0 +1,22 @@
+/* Nudge keeps its original frames and motion; shift Grid.Pe's artwork left. */
+img[src$="/assets/work/gridpe.webp"] {
+  object-position: 55% center !important;
+}
+
+/* Keep biography portraits square, matching the original inline image slot. */
+p img[src$="/assets/work/portrait.webp"] {
+  width: 1em !important;
+  height: 1em !important;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Show complete case-study panels inside the original animated image frames. */
+img[src*="/assets/work/gallery/"] {
+  object-fit: contain !important;
+  object-position: center !important;
+}
+img[src*="/assets/work/gallery/gridpe/"] { background: #0b0b0b; }
+img[src*="/assets/work/gallery/esim-crm/"] { background: #041f17; }
+img[src*="/assets/work/gallery/design-system/"] { background: #f4f4f6; }
+img[src*="/assets/work/gallery/system-studio/"] { background: #fafbfa; }

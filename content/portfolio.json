@@ -1,0 +1,681 @@
+{
+  "projects": [
+    {
+      "id": "leVeLIZbF",
+      "oldSlug": "meridian-health",
+      "slug": "gridpe",
+      "title": "Grid.Pe",
+      "summary": "A fintech product concept for ordering cash to your doorstep, with upfront fees, rider tracking, and digital receipts.",
+      "tags": [
+        "Fintech",
+        "Product Concept"
+      ],
+      "role": "Product Designer",
+      "scope": "Prototype / concept",
+      "focus": "Cash delivery",
+      "platform": "Mobile app",
+      "image": "/assets/work/gridpe.webp",
+      "externalUrl": "https://gridpe.framer.website/",
+      "sections": [
+        {
+          "heading": "Cash, delivered on demand",
+          "paragraphs": [
+            "Grid.Pe explores a straightforward idea: ordering cash to a shop or home instead of making a trip to a bank or ATM. The concept brings the request, delivery, verification, and receipt into one mobile journey.",
+            "I designed Grid.Pe as a product concept and prototype. The demo explores the customer journey, while the project site introduces the idea and collects early interest through a waitlist."
+          ]
+        },
+        {
+          "heading": "Make the request understandable",
+          "paragraphs": [
+            "The proposed flow starts with an amount, delivery address, and preferred time. Fees are shown before the customer commits, so the request can be reviewed as a complete transaction rather than a sequence of disconnected screens.",
+            "The design focus is the information a customer needs at each step: what they are requesting, what it costs, where it will arrive, and what happens next."
+          ]
+        },
+        {
+          "heading": "Make progress visible",
+          "paragraphs": [
+            "After an order is placed, the concept lets the customer follow the rider and see delivery progress. Verification and an instant digital receipt complete the journey.",
+            "The proposed payment sequence places confirmation before capture: the customer verifies the delivery, confirms receipt, and receives a digital record of the transaction."
+          ]
+        },
+        {
+          "heading": "Design for trust",
+          "paragraphs": [
+            "Verified riders, visible fees, clear confirmation, and a receipt are central to the concept. They give the customer information to review at the points where money and responsibility change hands.",
+            "The interface should distinguish a request from a confirmed delivery. A customer needs to understand which action is still pending before leaving the screen."
+          ]
+        },
+        {
+          "heading": "Explore adjacent needs",
+          "paragraphs": [
+            "The concept also includes foreign-exchange discovery and live-rate views. These are presented as proposed product capabilities alongside the core cash-delivery journey.",
+            "Keeping the core flow clear is the priority: the customer should be able to request cash without having to understand every additional feature."
+          ]
+        },
+        {
+          "heading": "Explore the prototype",
+          "paragraphs": [
+            "The project site contains the product overview, demo links, and waitlist. It is the clearest place to explore the concept in context.",
+            "The prototype brings the proposed flow together: request an amount, review the cost, follow the delivery, and confirm receipt."
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "field": "VgTI7GPgd",
+          "src": "/assets/work/gallery/gridpe/onboarding.webp",
+          "alt": "Grid.Pe — Sign-in and onboarding screens",
+          "pixelWidth": 1400,
+          "pixelHeight": 1047,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/98f5d2232641549.696e28b3896e5.png"
+        },
+        {
+          "field": "gF5lHaYLx",
+          "src": "/assets/work/gallery/gridpe/cash-request.webp",
+          "alt": "Grid.Pe — Home, cash request, and amount entry",
+          "pixelWidth": 1400,
+          "pixelHeight": 704,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ca2e86232641549.696e28b383a32.png"
+        },
+        {
+          "field": "pAvQLahrh",
+          "src": "/assets/work/gallery/gridpe/delivery-tracking.webp",
+          "alt": "Grid.Pe — Delivery tracking and rider details",
+          "pixelWidth": 1400,
+          "pixelHeight": 702,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/0e3a48232641549.696e28b385467.png"
+        },
+        {
+          "field": "WLHhWaUUA",
+          "src": "/assets/work/gallery/gridpe/order-confirmation.webp",
+          "alt": "Grid.Pe — Order review, scheduling, and confirmation",
+          "pixelWidth": 1400,
+          "pixelHeight": 704,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/31db71232641549.696e28b388f5a.png"
+        },
+        {
+          "field": "w3odghtHA",
+          "src": "/assets/work/gallery/gridpe/wallet.webp",
+          "alt": "Grid.Pe — Wallet balance, transactions, and account screens",
+          "pixelWidth": 1400,
+          "pixelHeight": 783,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/49712a232641549.696e28b389e98.png"
+        },
+        {
+          "field": "P6B5F5Hvc",
+          "src": "/assets/work/gallery/gridpe/cash-flow.webp",
+          "alt": "Grid.Pe — Cash-order flow diagram",
+          "pixelWidth": 1400,
+          "pixelHeight": 1077,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b84ee7232641549.696e28b37e51a.png"
+        }
+      ]
+    },
+    {
+      "id": "Mu6zwzInn",
+      "oldSlug": "stylebook",
+      "slug": "esim-crm",
+      "title": "eSIM CRM",
+      "summary": "Enterprise telecom workflows that bring customer management, billing, and analytics into a readable operational interface.",
+      "tags": [
+        "Telecom",
+        "Enterprise CRM"
+      ],
+      "role": "Senior Product Designer",
+      "scope": "Enterprise product",
+      "focus": "CRM, billing & analytics",
+      "platform": "Web platform",
+      "image": "/assets/work/esim-crm.webp",
+      "externalUrl": "https://www.behance.net/gallery/243223895/Enterprise-CRM-for-Scalable-eSIM-Operations",
+      "sections": [
+        {
+          "heading": "Telecom operations, made legible",
+          "paragraphs": [
+            "This project focuses on carrier-scale eSIM operations. The work brings together customer management, billing, and analytics: connected tasks that need to remain understandable even when there is a large amount of information on screen.",
+            "This work is part of my time at Glowingbud (Telna), designing enterprise software for telecom operations."
+          ]
+        },
+        {
+          "heading": "Organise around the work",
+          "paragraphs": [
+            "The interface needs a clear relationship between customer records, operational information, and billing. Information architecture provides the structure that makes those areas feel like parts of one product.",
+            "The design focus is helping people find the relevant record and understand its context without repeatedly reconstructing the workflow."
+          ]
+        },
+        {
+          "heading": "Handle density deliberately",
+          "paragraphs": [
+            "Enterprise interfaces often need to show more than a single number or action. Tables, status information, and related details should have a hierarchy that supports both scanning and closer inspection.",
+            "The visual work balances information density with readable typography, consistent alignment, and clear separation between primary actions and supporting details."
+          ]
+        },
+        {
+          "heading": "Connect the underlying system",
+          "paragraphs": [
+            "Reusable tokens and primitives give repeated interface patterns a common language across the CRM, billing, and analytics screens.",
+            "The purpose is practical consistency: a control should communicate the same purpose and state wherever it appears."
+          ]
+        },
+        {
+          "heading": "Design close to implementation",
+          "paragraphs": [
+            "I work with product and engineering teams on flows, states, and reusable interface patterns. Understanding the system underneath the screen helps make design decisions implementable.",
+            "The work connects operational requirements to interface decisions: which information belongs together, which states need to be visible, and how repeated patterns behave across screens."
+          ]
+        },
+        {
+          "heading": "View the original case study",
+          "paragraphs": [
+            "Explore the interface and visual details in Enterprise CRM for Scalable eSIM Operations on Behance.",
+            "The presentation brings the CRM, billing, and analytics work together in the context of enterprise eSIM operations."
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "field": "VgTI7GPgd",
+          "src": "/assets/work/gallery/esim-crm/operations-dashboard.webp",
+          "alt": "eSIM CRM — Enterprise operations dashboard",
+          "pixelWidth": 1400,
+          "pixelHeight": 567,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/d48484243223895.697cd6d8b5e69.png"
+        },
+        {
+          "field": "gF5lHaYLx",
+          "src": "/assets/work/gallery/esim-crm/information-architecture.webp",
+          "alt": "eSIM CRM — Super-admin information architecture",
+          "pixelWidth": 1400,
+          "pixelHeight": 880,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b515b8243223895.697cd6d8b47de.png"
+        },
+        {
+          "field": "pAvQLahrh",
+          "src": "/assets/work/gallery/esim-crm/customer-management.webp",
+          "alt": "eSIM CRM — Customer list and management interface",
+          "pixelWidth": 1400,
+          "pixelHeight": 523,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ad8bf5243223895.697cd6d8b666f.png"
+        },
+        {
+          "field": "WLHhWaUUA",
+          "src": "/assets/work/gallery/esim-crm/customer-overview.webp",
+          "alt": "eSIM CRM — Customer dashboard and operational metrics",
+          "pixelWidth": 1400,
+          "pixelHeight": 534,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/bf1054243223895.697cd6d8b9cdb.png"
+        },
+        {
+          "field": "w3odghtHA",
+          "src": "/assets/work/gallery/esim-crm/customer-creation.webp",
+          "alt": "eSIM CRM — Customer creation form",
+          "pixelWidth": 1400,
+          "pixelHeight": 523,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/50433b243223895.697cd6d8b52e5.png"
+        }
+      ]
+    },
+    {
+      "id": "KUygdrZsk",
+      "oldSlug": "homestead",
+      "slug": "system-studio",
+      "title": "System Studio",
+      "summary": "A working design-token and component workbench for exploring foundations, primitives, and interface decisions in code.",
+      "tags": [
+        "Developer Tools",
+        "Design Tokens"
+      ],
+      "role": "Designer & Builder",
+      "scope": "Interactive workbench",
+      "focus": "Tokens & primitives",
+      "platform": "Web tool",
+      "image": "/assets/work/design-system-studio.webp",
+      "externalUrl": "https://biradhwaj-design-tokens.vercel.app/",
+      "sections": [
+        {
+          "heading": "A system you can work with",
+          "paragraphs": [
+            "System Studio is a web-based design-token and component workbench. It makes the foundations of an interface tangible: values, relationships, and reusable pieces can be explored in a working environment.",
+            "The project extends my interest in design systems beyond a static library. The live tool is part of the portfolio and can be opened directly."
+          ]
+        },
+        {
+          "heading": "Name the decisions",
+          "paragraphs": [
+            "Tokens give recurring decisions a stable name. A system becomes easier to understand when colours, typography, spacing, and surfaces have roles rather than being treated as unrelated values.",
+            "The workbench provides a place to see those decisions together and consider how changes affect the surrounding interface."
+          ]
+        },
+        {
+          "heading": "Build from primitives",
+          "paragraphs": [
+            "Primitives are the small reusable pieces from which more complex interfaces are assembled. They help a team reason about shared behaviour before creating another one-off component.",
+            "The system work includes 182 tokens and 18 primitives, giving designers and engineers a shared set of foundations to work from."
+          ]
+        },
+        {
+          "heading": "Keep design and code connected",
+          "paragraphs": [
+            "A working browser environment makes it possible to inspect decisions in the medium where the product will run. It supports conversations about implementation as well as visual intent.",
+            "This is especially useful when a design decision affects several components or themes rather than a single screen."
+          ]
+        },
+        {
+          "heading": "Treat the system as a product",
+          "paragraphs": [
+            "A useful workbench needs clear navigation, understandable naming, and visible relationships between its parts. The people using a design system need an interface to the system itself.",
+            "The project explores that interface through a running tool rather than presenting the system only as a set of screenshots."
+          ]
+        },
+        {
+          "heading": "Open the workbench",
+          "paragraphs": [
+            "The live System Studio site is available to explore. It shows the current state of the token and component workbench.",
+            "Explore the foundations and reusable pieces directly in the browser to see how the system fits together."
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "field": "VgTI7GPgd",
+          "src": "/assets/work/gallery/system-studio/overview.jpg",
+          "alt": "System Studio — Live workbench overview",
+          "pixelWidth": 1324,
+          "pixelHeight": 928,
+          "source": "https://biradhwaj-design-tokens.vercel.app/#overview"
+        },
+        {
+          "field": "gF5lHaYLx",
+          "src": "/assets/work/gallery/system-studio/color.jpg",
+          "alt": "System Studio — Live color-token editor",
+          "pixelWidth": 1324,
+          "pixelHeight": 928,
+          "source": "https://biradhwaj-design-tokens.vercel.app/#color"
+        },
+        {
+          "field": "pAvQLahrh",
+          "src": "/assets/work/gallery/system-studio/buttons.jpg",
+          "alt": "System Studio — Interactive button variants",
+          "pixelWidth": 1324,
+          "pixelHeight": 928,
+          "source": "https://biradhwaj-design-tokens.vercel.app/#buttons"
+        },
+        {
+          "field": "WLHhWaUUA",
+          "src": "/assets/work/gallery/system-studio/tokenmap.jpg",
+          "alt": "System Studio — Token dependency map",
+          "pixelWidth": 1324,
+          "pixelHeight": 928,
+          "source": "https://biradhwaj-design-tokens.vercel.app/#tokenmap"
+        },
+        {
+          "field": "w3odghtHA",
+          "src": "/assets/work/gallery/system-studio/typography.jpg",
+          "alt": "System Studio — Typography playground",
+          "pixelWidth": 1324,
+          "pixelHeight": 928,
+          "source": "https://biradhwaj-design-tokens.vercel.app/#type"
+        },
+        {
+          "field": "P6B5F5Hvc",
+          "src": "/assets/work/gallery/system-studio/states.jpg",
+          "alt": "System Studio — Component state matrix",
+          "pixelWidth": 1324,
+          "pixelHeight": 928,
+          "source": "https://biradhwaj-design-tokens.vercel.app/#statematrix"
+        }
+      ]
+    },
+    {
+      "id": "HSiLSRbau",
+      "oldSlug": "north-light",
+      "slug": "design-system",
+      "title": "Design System",
+      "summary": "Reusable foundations and components for consistent interfaces as a product and its team grow.",
+      "tags": [
+        "Design Systems",
+        "Components"
+      ],
+      "role": "Product Designer",
+      "scope": "System foundations",
+      "focus": "Reusable components",
+      "platform": "Digital products",
+      "image": "/assets/work/design-system.webp",
+      "externalUrl": "https://www.behance.net/gallery/237864037/Design-System-for-Scalable-Digital-Experiences",
+      "sections": [
+        {
+          "heading": "Build consistency into the product",
+          "paragraphs": [
+            "This project brings together foundations and reusable components for scalable digital experiences. The goal is to make repeated interface decisions easier to understand and apply.",
+            "It is design-system work: the relationship between foundations, components, and the products built with them is the focus of the presentation."
+          ]
+        },
+        {
+          "heading": "Start with foundations",
+          "paragraphs": [
+            "Typography, colour, spacing, and surface treatments establish the basic language of an interface. Consistent foundations help related screens feel like parts of the same product.",
+            "Giving those decisions a shared structure is a starting point for building components, rather than an extra layer added after screens are complete."
+          ]
+        },
+        {
+          "heading": "Make components reusable",
+          "paragraphs": [
+            "A component is useful when its purpose and behaviour are clear enough to reuse. Variants should represent meaningful differences instead of accumulating every visual exception.",
+            "The work centres on a library that supports repeatable interface patterns as the product surface grows."
+          ]
+        },
+        {
+          "heading": "Explain usage, not just appearance",
+          "paragraphs": [
+            "A reusable library needs context: what a component is for, which states it supports, and how it relates to nearby patterns. Documentation makes those choices easier to carry into product work.",
+            "The system should help a designer or engineer choose a suitable pattern without having to infer the intent from a screenshot."
+          ]
+        },
+        {
+          "heading": "Support a growing team",
+          "paragraphs": [
+            "Shared foundations reduce the number of decisions that must be reopened on every screen. They also create a common vocabulary for discussions between design and engineering.",
+            "Clear naming and reusable patterns make it easier to discuss a change in the context of the whole product, rather than one screen at a time."
+          ]
+        },
+        {
+          "heading": "View the system presentation",
+          "paragraphs": [
+            "Explore the foundations and component work in Design System for Scalable Digital Experiences on Behance.",
+            "System Studio is a related but separate project: an interactive workbench for exploring design tokens and components in the browser."
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "field": "VgTI7GPgd",
+          "src": "/assets/work/gallery/design-system/atomic-design.webp",
+          "alt": "Design System — Atomic design structure and component foundations",
+          "pixelWidth": 2800,
+          "pixelHeight": 2409,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/049351237864037.690994527a901.png"
+        },
+        {
+          "field": "gF5lHaYLx",
+          "src": "/assets/work/gallery/design-system/color-foundations.webp",
+          "alt": "Design System — Brand colors, neutral palette, and semantic colors",
+          "pixelWidth": 1400,
+          "pixelHeight": 992,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3bc94f237864037.690994527bca0.png"
+        },
+        {
+          "field": "pAvQLahrh",
+          "src": "/assets/work/gallery/design-system/button-system.webp",
+          "alt": "Design System — Button sizing, spacing, and variants",
+          "pixelWidth": 1400,
+          "pixelHeight": 954,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/db746d237864037.690994527ae7e.png"
+        },
+        {
+          "field": "WLHhWaUUA",
+          "src": "/assets/work/gallery/design-system/form-states.webp",
+          "alt": "Design System — Text-field variants and validation states",
+          "pixelWidth": 1400,
+          "pixelHeight": 675,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/61019d237864037.690994527a201.png"
+        },
+        {
+          "field": "w3odghtHA",
+          "src": "/assets/work/gallery/design-system/system-scaling.webp",
+          "alt": "Design System — Reusable patterns and system expansion",
+          "pixelWidth": 1400,
+          "pixelHeight": 786,
+          "source": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/cb999a237864037.690994527eb91.png"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "oldSlug": "ideas-need-silence",
+      "slug": "designing-clear-fintech-flows",
+      "title": "Designing Clear Fintech Flows",
+      "date": "2026-11-13T00:00:00.000Z",
+      "image": "/assets/work/gridpe.webp",
+      "sections": [
+        {
+          "heading": "Start with the decision",
+          "paragraphs": [
+            "A financial interface asks someone to make a commitment. Before styling the primary button, decide what the person needs to know to make that commitment: the amount, the fee, the recipient or destination, and when the action takes effect.",
+            "Put those details near the decision. A fee explained three screens earlier is easy to forget. A clear review step lets the person check the full transaction without relying on memory."
+          ]
+        },
+        {
+          "heading": "Separate intent from completion",
+          "paragraphs": [
+            "A request submitted is not the same as money delivered. A payment authorised is not always a payment captured. The interface should use labels that describe the actual state of the action.",
+            "Map the important states before drawing the happy path. Include waiting, confirmation, failure, cancellation, and recovery where they apply. Each state needs an answer to two questions: what has happened, and what can I do now?"
+          ]
+        },
+        {
+          "heading": "Make the next step explicit",
+          "paragraphs": [
+            "Confirmation screens should give useful information, not just celebrate. Show the reference, explain what happens next, and make the receipt or history easy to find.",
+            "The same principle applies when something fails. Keep the person's entered information where possible, explain what remains unchanged, and distinguish retrying from starting a second transaction. Clarity at these moments matters more than a decorative success animation."
+          ]
+        }
+      ]
+    },
+    {
+      "oldSlug": "geometry-builds-trust",
+      "slug": "making-dense-crm-screens-readable",
+      "title": "Making Dense CRM Screens Readable",
+      "date": "2026-11-13T00:00:00.000Z",
+      "image": "/assets/work/esim-crm.webp",
+      "sections": [
+        {
+          "heading": "Density is not the enemy",
+          "paragraphs": [
+            "An enterprise screen may legitimately need many records, fields, and actions. Removing useful information can make the interface quieter while making the work harder. The first question is what the user needs to compare, decide, or change.",
+            "Organise the screen around that task. A table for comparing accounts needs a different hierarchy from a detail view used to investigate one account."
+          ]
+        },
+        {
+          "heading": "Give scanning a structure",
+          "paragraphs": [
+            "Align values consistently and keep related information together. Use a small number of visual priorities so that a person can distinguish identity, status, and action without reading every cell.",
+            "Consider what belongs in the default view and what can be revealed when needed. Hidden detail is useful only if its existence and access are predictable. Progressive disclosure should reduce distraction without making essential information difficult to discover."
+          ]
+        },
+        {
+          "heading": "Design actions in context",
+          "paragraphs": [
+            "A row action should make its target clear. A bulk action should explain what is selected and what will change. Destructive actions need enough context to avoid a user acting on the wrong set of records.",
+            "Review empty, loading, and error states with the same care as a populated table. Those states are part of the workflow, and they often determine whether a user can recover without asking someone else for help."
+          ]
+        }
+      ]
+    },
+    {
+      "oldSlug": "everyday-beauty",
+      "slug": "design-tokens-as-shared-language",
+      "title": "Design Tokens as a Shared Language",
+      "date": "2026-11-13T00:00:00.000Z",
+      "image": "/assets/work/design-system-studio.webp",
+      "sections": [
+        {
+          "heading": "A name carries intent",
+          "paragraphs": [
+            "A colour value tells you what will be rendered. A semantic token can also tell you why that colour is being used. A name such as text-muted communicates a role that a raw hex value does not.",
+            "That distinction becomes useful when the visual treatment changes. The role can stay stable while the value adapts to a theme or a revised brand direction."
+          ]
+        },
+        {
+          "heading": "Keep the layers understandable",
+          "paragraphs": [
+            "Separate raw choices from the roles components consume. A palette answers which colours exist; semantic tokens answer how the interface uses them. Component-specific values may be needed, but they should not obscure those relationships.",
+            "Avoid adding a new token simply because two screens have slightly different values. First ask whether the difference has a purpose. A system full of unexplained exceptions is difficult to use even if every exception has a name."
+          ]
+        },
+        {
+          "heading": "Make change visible",
+          "paragraphs": [
+            "A token change can affect many components. A workbench or preview page helps a team inspect those effects in context before accepting the change.",
+            "Documentation should explain the intended use and the relationship to other tokens. The value itself is only one part of the system. A shared vocabulary makes it easier for design and engineering to discuss a decision without translating between two unrelated sets of names."
+          ]
+        }
+      ]
+    },
+    {
+      "oldSlug": "the-power-of-focus",
+      "slug": "prototyping-to-answer-questions",
+      "title": "Prototype to Answer a Question",
+      "date": "2026-11-13T00:00:00.000Z",
+      "image": "/assets/work/gridpe.webp",
+      "sections": [
+        {
+          "heading": "Decide what you need to learn",
+          "paragraphs": [
+            "A prototype does not need to demonstrate the whole product. It needs enough detail to answer the question in front of the team. That might be whether a sequence is understandable, whether a state is visible, or whether a component behaves as expected.",
+            "Write that question before choosing the tool. Otherwise it is easy to spend time polishing interactions that will not change the decision."
+          ]
+        },
+        {
+          "heading": "Match fidelity to uncertainty",
+          "paragraphs": [
+            "A rough flow can be enough to discuss information architecture. A coded prototype may be more useful for keyboard behaviour, resizing, or interactions that depend on real browser constraints.",
+            "Higher fidelity is not automatically better. It can make unfinished decisions look settled. Be clear about which parts are being explored and which parts are intentionally outside the prototype."
+          ]
+        },
+        {
+          "heading": "Keep observations separate from outcomes",
+          "paragraphs": [
+            "A working demo shows that an interaction can be represented. It does not, by itself, establish usability or market demand. Keep prototype status separate from a product launch, and keep feedback separate from measured results.",
+            "The useful output is a decision: what changed, what remains uncertain, and what should be checked next. A prototype that resolves one important question can be more valuable than a larger demo that looks complete but leaves the team guessing."
+          ]
+        }
+      ]
+    },
+    {
+      "oldSlug": "a-greener-workspace",
+      "slug": "useful-empty-and-error-states",
+      "title": "Useful Empty and Error States",
+      "date": "2026-11-13T00:00:00.000Z",
+      "image": "/assets/work/esim-crm.webp",
+      "sections": [
+        {
+          "heading": "Explain why the screen is empty",
+          "paragraphs": [
+            "An empty screen can mean many things: a new account, no matching search results, a missing permission, or a failed request. Each situation needs a different explanation.",
+            "Start by identifying the cause. Then show the next useful action. A new workspace might need its first record; a filtered table might need a way to clear filters. Neither benefits from the same generic illustration and message."
+          ]
+        },
+        {
+          "heading": "Protect the work already done",
+          "paragraphs": [
+            "When a submission fails, preserve the user's input where possible. Explain whether the request was accepted, rejected, or left uncertain. A vague error can prompt repeated submissions and make the situation harder to resolve.",
+            "Use specific language when the system knows the cause. If it does not, avoid pretending otherwise. A clear retry option and a route to support are more useful than a confident but inaccurate explanation."
+          ]
+        },
+        {
+          "heading": "Treat recovery as a flow",
+          "paragraphs": [
+            "Recovery should be designed as deliberately as success. Where does the user return? Which information remains available? Can they safely repeat the action?",
+            "These questions are especially important in operational software, where people may be working through a queue. A helpful state reduces the amount they need to reconstruct before continuing. The goal is not just to make an error look less alarming; it is to help the person finish the task."
+          ]
+        }
+      ]
+    },
+    {
+      "oldSlug": "the-creative-desk",
+      "slug": "designing-for-real-constraints",
+      "title": "Designing for Real Constraints",
+      "date": "2026-11-13T00:00:00.000Z",
+      "image": "/assets/work/design-system.webp",
+      "sections": [
+        {
+          "heading": "Name the constraint",
+          "paragraphs": [
+            "A deadline, a platform limitation, and a missing piece of research are different kinds of constraints. Naming them makes it easier to decide what can change and what needs to be worked around.",
+            "Bring those conditions into the conversation early. A design that depends on an unavailable capability is not ready for handoff just because the screens are polished."
+          ]
+        },
+        {
+          "heading": "Separate the essential from the ideal",
+          "paragraphs": [
+            "Identify what the experience must do to support the core task. Then distinguish improvements that can follow from requirements that cannot be deferred without breaking the flow.",
+            "This is not an invitation to ignore detail. It is a way to put detail where it matters most. A clear confirmation state may be more important than an additional animation or an extra custom component."
+          ]
+        },
+        {
+          "heading": "Record the tradeoff",
+          "paragraphs": [
+            "When a decision is made under a constraint, document why. Future teams should be able to tell whether a behaviour reflects user needs, a deliberate compromise, or a limitation that no longer applies.",
+            "Good collaboration makes those tradeoffs visible. Product, design, and engineering can then work from the same understanding instead of rediscovering the reasoning during implementation. A smaller, coherent release is often a better starting point than a larger set of disconnected promises."
+          ]
+        }
+      ]
+    },
+    {
+      "oldSlug": "materials-and-memory",
+      "slug": "from-components-to-systems",
+      "title": "From Components to Systems",
+      "date": "2026-11-13T00:00:00.000Z",
+      "image": "/assets/work/design-system.webp",
+      "sections": [
+        {
+          "heading": "A library is only the beginning",
+          "paragraphs": [
+            "A collection of components does not automatically become a design system. People still need to understand when to use each pattern, how its states work, and which decisions are shared across the product.",
+            "The system includes those relationships. It is the explanation that connects foundations, components, and product-specific workflows."
+          ]
+        },
+        {
+          "heading": "Design the edges",
+          "paragraphs": [
+            "A component's default state is usually the easiest part to present. The harder questions appear with long content, validation errors, disabled actions, or narrow layouts.",
+            "Document these cases alongside the main examples. A reusable pattern should communicate its boundaries so that teams can recognise when they need a different pattern instead of forcing an unsuitable one into place."
+          ]
+        },
+        {
+          "heading": "Make contribution understandable",
+          "paragraphs": [
+            "A system needs a practical way to change. Teams should know how to propose a new pattern, compare it with existing options, and record an accepted decision.",
+            "Consistency does not mean every screen must look identical. It means differences have reasons and repeated problems have a shared starting point. A useful system makes those reasons easier to discuss, while leaving room for the product to evolve."
+          ]
+        }
+      ]
+    },
+    {
+      "oldSlug": "beyond-the-screen",
+      "slug": "reducing-handoff-drift",
+      "title": "Reducing Handoff Drift",
+      "date": "2026-11-13T00:00:00.000Z",
+      "image": "/assets/work/design-system-studio.webp",
+      "sections": [
+        {
+          "heading": "Share the behaviour",
+          "paragraphs": [
+            "A static screen captures one moment. Implementation needs more: what triggers a change, what data is available, which action is allowed, and what happens when a request is delayed or fails.",
+            "Describe those behaviours close to the relevant interface. An interaction example or a small prototype can make the intent easier to inspect than a separate document full of assumptions."
+          ]
+        },
+        {
+          "heading": "Use a common vocabulary",
+          "paragraphs": [
+            "Design tokens, component names, and state labels help teams refer to the same decisions. The vocabulary is useful only when the design and implementation meanings stay aligned.",
+            "When a component differs in code, make the difference visible and decide whether to update the design, the implementation, or both. Treating the gap as a shared decision is more productive than leaving two silent versions of the same pattern."
+          ]
+        },
+        {
+          "heading": "Review the running product",
+          "paragraphs": [
+            "Check the work in the browser, with real content and realistic states. Text wrapping, focus behaviour, and loading sequences are easier to assess in the medium where they happen.",
+            "The purpose of handoff is not to transfer responsibility for a finished picture. It is to give the next person enough context to build the intended experience. Shared examples and implementation reviews keep that conversation alive after the initial design is approved."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://biradhwaj.vercel.app/",
+    "https://biradhwaj.framer.website/",
+    "https://gridpe.framer.website/",
+    "https://biradhwaj-design-tokens.vercel.app/"
+  ],
+  "notes": "Grid.Pe status confirmed by user: prototype/product concept. Journal articles newly authored with user approval. No project-specific dates, team sizes or performance claims are inferred."
+}

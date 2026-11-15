@@ -1,3 +1,5 @@
+> The root site now serves the Nudge replica. See [NUDGE.md](./NUDGE.md) for routes, setup, verification, and contact delivery configuration.
+
 # Biradhwaj Senapati — portfolio
 
 My personal portfolio, hosted at [biradhwaj.vercel.app](https://biradhwaj.vercel.app).

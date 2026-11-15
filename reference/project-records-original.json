@@ -1,0 +1,610 @@
+[
+  {
+    "pointer": "0/4/12414",
+    "data": {
+      "id": {
+        "type": "string",
+        "value": "leVeLIZbF"
+      },
+      "createdAt": {
+        "type": "date",
+        "value": "2026-03-19T02:14:27.225Z"
+      },
+      "updatedAt": {
+        "type": "date",
+        "value": "2026-04-10T07:05:52.493Z"
+      },
+      "nextItemId": {
+        "type": "string",
+        "value": "Mu6zwzInn"
+      },
+      "KVCXsWDZS": {
+        "type": "string",
+        "value": "meridian-health"
+      },
+      "N9PVOHoUg": {
+        "type": "date",
+        "value": "2026-03-19T00:00:00.000Z"
+      },
+      "rAITKxrzh": {
+        "type": "string",
+        "value": "Grid.Pe"
+      },
+      "rS05UF0Io": {
+        "type": "string",
+        "value": "Doorstep cash withdrawal, taken from problem definition to a shipped mobile product."
+      },
+      "v80eqeLsH": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/gridpe.webp",
+          "srcSet": "/assets/work/gridpe.webp 512w,/assets/work/gridpe.webp 1024w,/assets/work/gridpe.webp 2048w,/assets/work/gridpe.webp 2400w",
+          "pixelWidth": 2400,
+          "pixelHeight": 1603,
+          "alt": "Grid.Pe project preview"
+        }
+      },
+      "ERYmqqg82": {
+        "type": "string",
+        "value": "Fintech"
+      },
+      "Dag0GQUu2": {
+        "type": "string",
+        "value": "Mobile App"
+      },
+      "vyzMKeGSA": {
+        "type": "string",
+        "value": "Product Designer"
+      },
+      "B8NfttVrW": {
+        "type": "string",
+        "value": "8 weeks"
+      },
+      "MarT7bDIS": {
+        "type": "string",
+        "value": "2 Enginners, 1 PM, me"
+      },
+      "IWcgMXwyy": {
+        "type": "string",
+        "value": "Web"
+      },
+      "fM51CJnkf": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"The Real Problem\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Therapists at Grid.Pe were documenting 3-5 client sessions daily. Each one meant clicking through 12 different screens, re-entering the same information multiple times, and hoping nothing crashed before they finished. People were losing work, getting disoriented, and spending 15-20 minutes per note when they had clients waiting.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"But here's what made it worse: the interface gave no indication of progress. Therapists would finish what felt like the last screen, only to discover three more hidden steps. The 'back' button sometimes saved your work and sometimes didn't. There was no auto-save, so one accidental click could erase 15 minutes of careful documentation.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The feedback we got was pointed:\"]],[4,\"ul\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I genuinely don't know if I'm done or if there are more screens hiding somewhere.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I've lost the same note three times this week.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'Why am I entering the session date in four different places?'\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The underlying issue wasn't just bad UI\u2014it was that nobody had ever looked at the complete journey. Each screen had been built separately over time, and they'd never been stitched into a coherent experience.\"]]]"
+      },
+      "VgTI7GPgd": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/gridpe.webp",
+          "srcSet": "/assets/work/gridpe.webp 512w,/assets/work/gridpe.webp 1024w,/assets/work/gridpe.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 1130,
+          "alt": "Grid.Pe project preview"
+        }
+      },
+      "WLOiLtgdz": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I Had to Work With\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No direct access to therapists\"]],[5,\". HIPAA compliance and client confidentiality meant I couldn't shadow sessions or run live usability tests. I had user surveys, interviews with clinical directors, and months of support tickets. Not ideal, but enough to identify patterns.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"A rigid design system.\"]],[5,\" The platform used a third-party component library we couldn't modify. Custom solutions weren't an option\u2014I had to work within existing patterns.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"An 8-week deadline.\"]],[5,\" Leadership wanted improvements shipped fast. A complete rebuild wasn't realistic.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"These constraints shaped everything. Instead of reimagining the whole system, I focused on the changes that would have the biggest impact with the least structural upheaval.\"]]]"
+      },
+      "gF5lHaYLx": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/gridpe.webp",
+          "srcSet": "/assets/work/gridpe.webp 512w,/assets/work/gridpe.webp 1024w,/assets/work/gridpe.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 1130,
+          "alt": "Grid.Pe project preview"
+        }
+      },
+      "lqwSGb8R9": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"Finding the Fix\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I started by mapping the entire 12-screen flow\u2014not just the UI, but how data moved between screens, where duplication happened, and where people got stuck. After analyzing support tickets and survey responses, three problems stood out:\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No sense of progress.\"]],[5,\" People couldn't tell where they were or what was left.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No safety net\"]],[5,\". One wrong click and your work vanished.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"Clunky information architecture\"]],[5,\". Screens were organized by database structure, not by how therapists actually think about documentation.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The clinical directors I interviewed described session notes as 'telling the story of what happened'\u2014context, observations, interventions, next steps. But the interface chopped that story into arbitrary fragments.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"So I focused on three fixes:\"]],[4,\"ol\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"A progress indicator that showed completed sections, current section, and what's remaining\u2014always visible, always clear.\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"Auto-save with real feedback. Not just saving in the background, but showing therapists exactly when their work was protected.\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"Consolidating screens from 12 to 7 by grouping related information the way therapists actually think about it, not the way the database happened to be structured.\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"All achievable within our constraints. No backend overhaul required.\"]]]"
+      },
+      "pAvQLahrh": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/gridpe.webp",
+          "srcSet": "/assets/work/gridpe.webp 512w,/assets/work/gridpe.webp 1024w,/assets/work/gridpe.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 1000,
+          "alt": "Grid.Pe project preview"
+        }
+      },
+      "TrJ9IPIgM": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What Actually Happened\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I wireframed the new flow and tested it with our internal clinical expert and customer success team (who talked to therapists daily). That's where I caught my mistakes.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"For example: I'd grouped 'treatment goals' and 'session interventions' together because they seemed related. But therapists think about them at totally different points\u2014goals get reviewed before the session, interventions get documented after. Keeping them separate made more sense.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The auto-save design also evolved. My first version showed a brief 'Saved' notification that disappeared quickly. Beta testers said they didn't notice it and still felt anxious. I changed it to a persistent 'Last saved [time]' indicator that updated live. Small tweak, massive difference in confidence.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"We shipped to a small beta group first. The response was immediate\u2014therapists noticed the progress bar and auto-save within minutes. We adjusted some section labels based on feedback, then rolled it out to everyone.\"]]]"
+      },
+      "WLHhWaUUA": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/gridpe.webp",
+          "srcSet": "/assets/work/gridpe.webp 512w,/assets/work/gridpe.webp 1024w,/assets/work/gridpe.webp 1199w",
+          "pixelWidth": 1199,
+          "pixelHeight": 514,
+          "alt": "Grid.Pe project preview"
+        }
+      },
+      "MiaQVIA_j": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What Changed\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Documentation time dropped from 15-20 minutes to 7-10 minutes. Support tickets about lost work decreased by 78% in the first month. In a follow-up survey, 89% of therapists said the new system was easier or much easier than before.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"But my favorite feedback was qualitative\"]],[4,\"ul\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'This is exactly what I needed\u2014I can finally see where I am.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I haven't lost a note since the update. Game changer.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'It actually feels like someone asked us what we needed.'\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Zero people requested to go back to the old version, which felt like the real success metric.\"]]]"
+      },
+      "w3odghtHA": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/gridpe.webp",
+          "srcSet": "/assets/work/gridpe.webp 512w,/assets/work/gridpe.webp 1024w,/assets/work/gridpe.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 1130,
+          "alt": "Grid.Pe project preview"
+        }
+      },
+      "ynjzhZ6iu": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I'd Do Differently\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I'd push harder for access to real users earlier. Working through intermediaries gave me valuable insights, but I missed nuances that only come from watching someone actually struggle with an interface. Even one shadowing session would have accelerated my understanding.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I'd also document existing problems more systematically. I relied heavily on anecdotal feedback and support tickets, which worked\u2014but a proper heuristic evaluation would have given me clearer evidence when advocating for changes.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"br\",{\"className\":\"trailing-break\"}]],[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I Learned\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Strategic improvements beat perfect overhauls. I wanted to rebuild everything into a sleek single-page experience. But given our constraints, that wasn't realistic. The three focused changes we made\u2014progress visibility, auto-save, better IA\u2014delivered serious value without requiring a ground-up rebuild.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Mental models beat logic. What made sense to me (grouping related data) didn't always match how therapists thought. Validating assumptions with people who actually do the work saved me from shipping something technically correct but functionally wrong.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Invisible design builds trust. The 'Last saved' indicator wasn't technically necessary\u2014the system was auto-saving either way. But it transformed how people felt about the experience. Sometimes the most important design work is making invisible processes visible.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"This is sample content for portfolio development purposes. Replace with your actual case studies when ready.\"]]]"
+      },
+      "P6B5F5Hvc": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/gridpe.webp",
+          "srcSet": "/assets/work/gridpe.webp 512w,/assets/work/gridpe.webp 1024w,/assets/work/gridpe.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 1050,
+          "alt": "Grid.Pe project preview"
+        }
+      }
+    }
+  },
+  {
+    "pointer": "0/12418/11852",
+    "data": {
+      "id": {
+        "type": "string",
+        "value": "Mu6zwzInn"
+      },
+      "createdAt": {
+        "type": "date",
+        "value": "2026-03-19T02:24:54.298Z"
+      },
+      "updatedAt": {
+        "type": "date",
+        "value": "2026-04-10T07:11:28.536Z"
+      },
+      "previousItemId": {
+        "type": "string",
+        "value": "leVeLIZbF"
+      },
+      "nextItemId": {
+        "type": "string",
+        "value": "KUygdrZsk"
+      },
+      "KVCXsWDZS": {
+        "type": "string",
+        "value": "stylebook"
+      },
+      "N9PVOHoUg": {
+        "type": "date",
+        "value": "2026-03-02T00:00:00.000Z"
+      },
+      "rAITKxrzh": {
+        "type": "string",
+        "value": "eSIM CRM"
+      },
+      "rS05UF0Io": {
+        "type": "string",
+        "value": "Carrier-scale eSIM operations: CRM, billing and analytics made legible without losing the power."
+      },
+      "v80eqeLsH": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/esim-crm.webp",
+          "srcSet": "/assets/work/esim-crm.webp 512w,/assets/work/esim-crm.webp 1024w,/assets/work/esim-crm.webp 2048w,/assets/work/esim-crm.webp 2400w",
+          "pixelWidth": 2400,
+          "pixelHeight": 1603,
+          "alt": "eSIM CRM project preview"
+        }
+      },
+      "ERYmqqg82": {
+        "type": "string",
+        "value": "Telecom"
+      },
+      "Dag0GQUu2": {
+        "type": "string",
+        "value": "Enterprise CRM"
+      },
+      "vyzMKeGSA": {
+        "type": "string",
+        "value": "Product Designer"
+      },
+      "B8NfttVrW": {
+        "type": "string",
+        "value": "8 weeks"
+      },
+      "MarT7bDIS": {
+        "type": "string",
+        "value": "2 Enginners, 1 PM, me"
+      },
+      "IWcgMXwyy": {
+        "type": "string",
+        "value": "Web"
+      },
+      "fM51CJnkf": {
+        "type": "richtext",
+        "value": "[1,[4,\"h5\",{\"dir\":\"auto\"},[5,\"The Real Problem\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Therapists at Grid.Pe were documenting 3-5 client sessions daily. Each one meant clicking through 12 different screens, re-entering the same information multiple times, and hoping nothing crashed before they finished. People were losing work, getting disoriented, and spending 15-20 minutes per note when they had clients waiting.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"But here's what made it worse: the interface gave no indication of progress. Therapists would finish what felt like the last screen, only to discover three more hidden steps. The 'back' button sometimes saved your work and sometimes didn't. There was no auto-save, so one accidental click could erase 15 minutes of careful documentation.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The feedback we got was pointed:\"]],[4,\"ul\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I genuinely don't know if I'm done or if there are more screens hiding somewhere.' \"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I've lost the same note three times this week.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'Why am I entering the session date in four different places?'\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The underlying issue wasn't just bad UI\u2014it was that nobody had ever looked at the complete journey. Each screen had been built separately over time, and they'd never been stitched into a coherent experience.\"]]]"
+      },
+      "VgTI7GPgd": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/esim-crm.webp",
+          "srcSet": "/assets/work/esim-crm.webp 512w,/assets/work/esim-crm.webp 1024w,/assets/work/esim-crm.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 1130,
+          "alt": "eSIM CRM project preview"
+        }
+      },
+      "WLOiLtgdz": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I Had to Work With\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No direct access to therapists\"]],[5,\". HIPAA compliance and client confidentiality meant I couldn't shadow sessions or run live usability tests. I had user surveys, interviews with clinical directors, and months of support tickets. Not ideal, but enough to identify patterns.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"A rigid design system.\"]],[5,\" The platform used a third-party component library we couldn't modify. Custom solutions weren't an option\u2014I had to work within existing patterns.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"An 8-week deadline.\"]],[5,\" Leadership wanted improvements shipped fast. A complete rebuild wasn't realistic.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"These constraints shaped everything. Instead of reimagining the whole system, I focused on the changes that would have the biggest impact with the least structural upheaval.\"]]]"
+      },
+      "gF5lHaYLx": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/esim-crm.webp",
+          "srcSet": "/assets/work/esim-crm.webp 512w,/assets/work/esim-crm.webp 1024w,/assets/work/esim-crm.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 818,
+          "alt": "eSIM CRM project preview"
+        }
+      },
+      "lqwSGb8R9": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"Finding the Fix\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I started by mapping the entire 12-screen flow\u2014not just the UI, but how data moved between screens, where duplication happened, and where people got stuck. After analyzing support tickets and survey responses, three problems stood out:\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No sense of progress.\"]],[5,\" People couldn't tell where they were or what was left.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No safety net\"]],[5,\". One wrong click and your work vanished.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"Clunky information architecture\"]],[5,\". Screens were organized by database structure, not by how therapists actually think about documentation.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The clinical directors I interviewed described session notes as 'telling the story of what happened'\u2014context, observations, interventions, next steps. But the interface chopped that story into arbitrary fragments.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"So I focused on three fixes:\"]],[4,\"ol\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"A progress indicator that showed completed sections, current section, and what's remaining\u2014always visible, always clear.\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"Auto-save with real feedback. Not just saving in the background, but showing therapists exactly when their work was protected.\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"Consolidating screens from 12 to 7 by grouping related information the way therapists actually think about it, not the way the database happened to be structured.\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"All achievable within our constraints. No backend overhaul required.\"]]]"
+      },
+      "pAvQLahrh": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/esim-crm.webp",
+          "srcSet": "/assets/work/esim-crm.webp 512w,/assets/work/esim-crm.webp 1024w,/assets/work/esim-crm.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 1130,
+          "alt": "eSIM CRM project preview"
+        }
+      },
+      "TrJ9IPIgM": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What Actually Happened\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I wireframed the new flow and tested it with our internal clinical expert and customer success team (who talked to therapists daily). That's where I caught my mistakes.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"For example: I'd grouped 'treatment goals' and 'session interventions' together because they seemed related. But therapists think about them at totally different points\u2014goals get reviewed before the session, interventions get documented after. Keeping them separate made more sense.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The auto-save design also evolved. My first version showed a brief 'Saved' notification that disappeared quickly. Beta testers said they didn't notice it and still felt anxious. I changed it to a persistent 'Last saved [time]' indicator that updated live. Small tweak, massive difference in confidence.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"We shipped to a small beta group first. The response was immediate\u2014therapists noticed the progress bar and auto-save within minutes. We adjusted some section labels based on feedback, then rolled it out to everyone.\"]]]"
+      },
+      "WLHhWaUUA": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/esim-crm.webp",
+          "srcSet": "/assets/work/esim-crm.webp 512w,/assets/work/esim-crm.webp 1024w,/assets/work/esim-crm.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 938,
+          "alt": "eSIM CRM project preview"
+        }
+      },
+      "MiaQVIA_j": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What Changed\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Documentation time dropped from 15-20 minutes to 7-10 minutes. Support tickets about lost work decreased by 78% in the first month. In a follow-up survey, 89% of therapists said the new system was easier or much easier than before.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"But my favorite feedback was qualitative\"]],[4,\"ul\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'This is exactly what I needed\u2014I can finally see where I am.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I haven't lost a note since the update. Game changer.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'It actually feels like someone asked us what we needed.'\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Zero people requested to go back to the old version, which felt like the real success metric.\"]]]"
+      },
+      "w3odghtHA": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/esim-crm.webp",
+          "srcSet": "/assets/work/esim-crm.webp 512w,/assets/work/esim-crm.webp 1024w,/assets/work/esim-crm.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 841,
+          "alt": "eSIM CRM project preview"
+        }
+      },
+      "ynjzhZ6iu": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I'd Do Differently\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I'd push harder for access to real users earlier. Working through intermediaries gave me valuable insights, but I missed nuances that only come from watching someone actually struggle with an interface. Even one shadowing session would have accelerated my understanding.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I'd also document existing problems more systematically. I relied heavily on anecdotal feedback and support tickets, which worked\u2014but a proper heuristic evaluation would have given me clearer evidence when advocating for changes.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"br\",{\"className\":\"trailing-break\"}]],[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I Learned\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Strategic improvements beat perfect overhauls. I wanted to rebuild everything into a sleek single-page experience. But given our constraints, that wasn't realistic. The three focused changes we made\u2014progress visibility, auto-save, better IA\u2014delivered serious value without requiring a ground-up rebuild.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Mental models beat logic. What made sense to me (grouping related data) didn't always match how therapists thought. Validating assumptions with people who actually do the work saved me from shipping something technically correct but functionally wrong.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Invisible design builds trust. The 'Last saved' indicator wasn't technically necessary\u2014the system was auto-saving either way. But it transformed how people felt about the experience. Sometimes the most important design work is making invisible processes visible.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"This is sample content for portfolio development purposes. Replace with your actual case studies when ready.\"]]]"
+      }
+    }
+  },
+  {
+    "pointer": "0/24270/12371",
+    "data": {
+      "id": {
+        "type": "string",
+        "value": "KUygdrZsk"
+      },
+      "createdAt": {
+        "type": "date",
+        "value": "2026-03-19T02:27:41.753Z"
+      },
+      "updatedAt": {
+        "type": "date",
+        "value": "2026-04-10T07:22:56.576Z"
+      },
+      "previousItemId": {
+        "type": "string",
+        "value": "Mu6zwzInn"
+      },
+      "nextItemId": {
+        "type": "string",
+        "value": "HSiLSRbau"
+      },
+      "KVCXsWDZS": {
+        "type": "string",
+        "value": "homestead"
+      },
+      "N9PVOHoUg": {
+        "type": "date",
+        "value": "2025-01-02T00:00:00.000Z"
+      },
+      "rAITKxrzh": {
+        "type": "string",
+        "value": "System Studio"
+      },
+      "rS05UF0Io": {
+        "type": "string",
+        "value": "182 tokens, 18 primitives. A living token pipeline designers and engineers both read from."
+      },
+      "v80eqeLsH": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system-studio.webp",
+          "srcSet": "/assets/work/design-system-studio.webp 512w,/assets/work/design-system-studio.webp 1024w,/assets/work/design-system-studio.webp 2048w,/assets/work/design-system-studio.webp 2400w",
+          "pixelWidth": 2400,
+          "pixelHeight": 1600,
+          "alt": "System Studio project preview"
+        }
+      },
+      "ERYmqqg82": {
+        "type": "string",
+        "value": "Developer Tools"
+      },
+      "Dag0GQUu2": {
+        "type": "string",
+        "value": "Design Tokens"
+      },
+      "vyzMKeGSA": {
+        "type": "string",
+        "value": "Product Designer"
+      },
+      "B8NfttVrW": {
+        "type": "string",
+        "value": "8 weeks"
+      },
+      "MarT7bDIS": {
+        "type": "string",
+        "value": "2 Enginners, 1 PM, me"
+      },
+      "IWcgMXwyy": {
+        "type": "string",
+        "value": "Web"
+      },
+      "fM51CJnkf": {
+        "type": "richtext",
+        "value": "[1,[4,\"h5\",{\"dir\":\"auto\"},[5,\"The Real Problem\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Therapists at Grid.Pe were documenting 3-5 client sessions daily. Each one meant clicking through 12 different screens, re-entering the same information multiple times, and hoping nothing crashed before they finished. People were losing work, getting disoriented, and spending 15-20 minutes per note when they had clients waiting.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"But here's what made it worse: the interface gave no indication of progress. Therapists would finish what felt like the last screen, only to discover three more hidden steps. The 'back' button sometimes saved your work and sometimes didn't. There was no auto-save, so one accidental click could erase 15 minutes of careful documentation.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The feedback we got was pointed:\"]],[4,\"ul\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I genuinely don't know if I'm done or if there are more screens hiding somewhere.' \"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I've lost the same note three times this week.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'Why am I entering the session date in four different places?'\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The underlying issue wasn't just bad UI\u2014it was that nobody had ever looked at the complete journey. Each screen had been built separately over time, and they'd never been stitched into a coherent experience.\"]]]"
+      },
+      "VgTI7GPgd": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system-studio.webp",
+          "srcSet": "/assets/work/design-system-studio.webp 512w,/assets/work/design-system-studio.webp 1024w,/assets/work/design-system-studio.webp 1920w",
+          "pixelWidth": 1920,
+          "pixelHeight": 1280,
+          "alt": "System Studio project preview"
+        }
+      },
+      "WLOiLtgdz": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I Had to Work With\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No direct access to therapists\"]],[5,\". HIPAA compliance and client confidentiality meant I couldn't shadow sessions or run live usability tests. I had user surveys, interviews with clinical directors, and months of support tickets. Not ideal, but enough to identify patterns.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"A rigid design system.\"]],[5,\" The platform used a third-party component library we couldn't modify. Custom solutions weren't an option\u2014I had to work within existing patterns.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"An 8-week deadline.\"]],[5,\" Leadership wanted improvements shipped fast. A complete rebuild wasn't realistic.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"These constraints shaped everything. Instead of reimagining the whole system, I focused on the changes that would have the biggest impact with the least structural upheaval.\"]]]"
+      },
+      "gF5lHaYLx": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system-studio.webp",
+          "srcSet": "/assets/work/design-system-studio.webp 512w,/assets/work/design-system-studio.webp 1024w,/assets/work/design-system-studio.webp 1920w",
+          "pixelWidth": 1920,
+          "pixelHeight": 1280,
+          "alt": "System Studio project preview"
+        }
+      },
+      "lqwSGb8R9": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"Finding the Fix\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I started by mapping the entire 12-screen flow\u2014not just the UI, but how data moved between screens, where duplication happened, and where people got stuck. After analyzing support tickets and survey responses, three problems stood out:\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No sense of progress.\"]],[5,\" People couldn't tell where they were or what was left.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No safety net\"]],[5,\". One wrong click and your work vanished.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"Clunky information architecture\"]],[5,\". Screens were organized by database structure, not by how therapists actually think about documentation.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The clinical directors I interviewed described session notes as 'telling the story of what happened'\u2014context, observations, interventions, next steps. But the interface chopped that story into arbitrary fragments.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"So I focused on three fixes:\"]],[4,\"ol\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"A progress indicator that showed completed sections, current section, and what's remaining\u2014always visible, always clear.\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"Auto-save with real feedback. Not just saving in the background, but showing therapists exactly when their work was protected.\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"Consolidating screens from 12 to 7 by grouping related information the way therapists actually think about it, not the way the database happened to be structured.\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"All achievable within our constraints. No backend overhaul required.\"]]]"
+      },
+      "pAvQLahrh": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system-studio.webp",
+          "srcSet": "/assets/work/design-system-studio.webp 512w,/assets/work/design-system-studio.webp 1024w,/assets/work/design-system-studio.webp 1500w",
+          "pixelWidth": 1500,
+          "pixelHeight": 1000,
+          "alt": "System Studio project preview"
+        }
+      },
+      "TrJ9IPIgM": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What Actually Happened\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I wireframed the new flow and tested it with our internal clinical expert and customer success team (who talked to therapists daily). That's where I caught my mistakes.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"For example: I'd grouped 'treatment goals' and 'session interventions' together because they seemed related. But therapists think about them at totally different points\u2014goals get reviewed before the session, interventions get documented after. Keeping them separate made more sense.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The auto-save design also evolved. My first version showed a brief 'Saved' notification that disappeared quickly. Beta testers said they didn't notice it and still felt anxious. I changed it to a persistent 'Last saved [time]' indicator that updated live. Small tweak, massive difference in confidence.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"We shipped to a small beta group first. The response was immediate\u2014therapists noticed the progress bar and auto-save within minutes. We adjusted some section labels based on feedback, then rolled it out to everyone.\"]]]"
+      },
+      "WLHhWaUUA": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system-studio.webp",
+          "srcSet": "/assets/work/design-system-studio.webp 512w,/assets/work/design-system-studio.webp 1024w,/assets/work/design-system-studio.webp 1920w",
+          "pixelWidth": 1920,
+          "pixelHeight": 1280,
+          "alt": "System Studio project preview"
+        }
+      },
+      "MiaQVIA_j": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What Changed\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Documentation time dropped from 15-20 minutes to 7-10 minutes. Support tickets about lost work decreased by 78% in the first month. In a follow-up survey, 89% of therapists said the new system was easier or much easier than before.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"But my favorite feedback was qualitative\"]],[4,\"ul\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'This is exactly what I needed\u2014I can finally see where I am.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I haven't lost a note since the update. Game changer.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'It actually feels like someone asked us what we needed.'\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Zero people requested to go back to the old version, which felt like the real success metric.\"]]]"
+      },
+      "w3odghtHA": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system-studio.webp",
+          "srcSet": "/assets/work/design-system-studio.webp 512w,/assets/work/design-system-studio.webp 1024w,/assets/work/design-system-studio.webp 1920w",
+          "pixelWidth": 1920,
+          "pixelHeight": 1282,
+          "alt": "System Studio project preview"
+        }
+      },
+      "ynjzhZ6iu": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I'd Do Differently\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I'd push harder for access to real users earlier. Working through intermediaries gave me valuable insights, but I missed nuances that only come from watching someone actually struggle with an interface. Even one shadowing session would have accelerated my understanding.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I'd also document existing problems more systematically. I relied heavily on anecdotal feedback and support tickets, which worked\u2014but a proper heuristic evaluation would have given me clearer evidence when advocating for changes.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"br\",{\"className\":\"trailing-break\"}]],[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I Learned\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Strategic improvements beat perfect overhauls. I wanted to rebuild everything into a sleek single-page experience. But given our constraints, that wasn't realistic. The three focused changes we made\u2014progress visibility, auto-save, better IA\u2014delivered serious value without requiring a ground-up rebuild.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Mental models beat logic. What made sense to me (grouping related data) didn't always match how therapists thought. Validating assumptions with people who actually do the work saved me from shipping something technically correct but functionally wrong.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Invisible design builds trust. The 'Last saved' indicator wasn't technically necessary\u2014the system was auto-saving either way. But it transformed how people felt about the experience. Sometimes the most important design work is making invisible processes visible.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"This is sample content for portfolio development purposes. Replace with your actual case studies when ready.\"]]]"
+      },
+      "P6B5F5Hvc": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system-studio.webp",
+          "srcSet": "/assets/work/design-system-studio.webp 512w,/assets/work/design-system-studio.webp 1024w,/assets/work/design-system-studio.webp 1920w",
+          "pixelWidth": 1920,
+          "pixelHeight": 1280,
+          "alt": "System Studio project preview"
+        }
+      }
+    }
+  },
+  {
+    "pointer": "0/36641/11780",
+    "data": {
+      "id": {
+        "type": "string",
+        "value": "HSiLSRbau"
+      },
+      "createdAt": {
+        "type": "date",
+        "value": "2026-03-19T02:28:37.065Z"
+      },
+      "updatedAt": {
+        "type": "date",
+        "value": "2026-04-10T07:19:54.071Z"
+      },
+      "previousItemId": {
+        "type": "string",
+        "value": "KUygdrZsk"
+      },
+      "KVCXsWDZS": {
+        "type": "string",
+        "value": "north-light"
+      },
+      "N9PVOHoUg": {
+        "type": "date",
+        "value": "2026-03-19T00:00:00.000Z"
+      },
+      "rAITKxrzh": {
+        "type": "string",
+        "value": "Design System"
+      },
+      "rS05UF0Io": {
+        "type": "string",
+        "value": "Components and foundations built to stay usable as the team and the surface area grew."
+      },
+      "v80eqeLsH": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system.webp",
+          "srcSet": "/assets/work/design-system.webp 512w,/assets/work/design-system.webp 1024w,/assets/work/design-system.webp 2048w,/assets/work/design-system.webp 2400w",
+          "pixelWidth": 2400,
+          "pixelHeight": 1600,
+          "alt": "Design System project preview"
+        }
+      },
+      "ERYmqqg82": {
+        "type": "string",
+        "value": "UI Systems"
+      },
+      "Dag0GQUu2": {
+        "type": "string",
+        "value": "Component Library"
+      },
+      "vyzMKeGSA": {
+        "type": "string",
+        "value": "Product Designer"
+      },
+      "B8NfttVrW": {
+        "type": "string",
+        "value": "8 weeks"
+      },
+      "MarT7bDIS": {
+        "type": "string",
+        "value": "2 Enginners, 1 PM, me"
+      },
+      "IWcgMXwyy": {
+        "type": "string",
+        "value": "Web"
+      },
+      "fM51CJnkf": {
+        "type": "richtext",
+        "value": "[1,[4,\"h5\",{\"dir\":\"auto\"},[5,\"The Real Problem\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Therapists at Grid.Pe were documenting 3-5 client sessions daily. Each one meant clicking through 12 different screens, re-entering the same information multiple times, and hoping nothing crashed before they finished. People were losing work, getting disoriented, and spending 15-20 minutes per note when they had clients waiting.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"But here's what made it worse: the interface gave no indication of progress. Therapists would finish what felt like the last screen, only to discover three more hidden steps. The 'back' button sometimes saved your work and sometimes didn't. There was no auto-save, so one accidental click could erase 15 minutes of careful documentation.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The feedback we got was pointed:\"]],[4,\"ul\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I genuinely don't know if I'm done or if there are more screens hiding somewhere.' \"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I've lost the same note three times this week.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'Why am I entering the session date in four different places?'\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The underlying issue wasn't just bad UI\u2014it was that nobody had ever looked at the complete journey. Each screen had been built separately over time, and they'd never been stitched into a coherent experience.\"]]]"
+      },
+      "VgTI7GPgd": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system.webp",
+          "srcSet": "/assets/work/design-system.webp 512w,/assets/work/design-system.webp 1024w,/assets/work/design-system.webp 1920w",
+          "pixelWidth": 1920,
+          "pixelHeight": 1280,
+          "alt": "Design System project preview"
+        }
+      },
+      "WLOiLtgdz": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I Had to Work With\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No direct access to therapists\"]],[5,\". HIPAA compliance and client confidentiality meant I couldn't shadow sessions or run live usability tests. I had user surveys, interviews with clinical directors, and months of support tickets. Not ideal, but enough to identify patterns.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"A rigid design system.\"]],[5,\" The platform used a third-party component library we couldn't modify. Custom solutions weren't an option\u2014I had to work within existing patterns.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"An 8-week deadline.\"]],[5,\" Leadership wanted improvements shipped fast. A complete rebuild wasn't realistic.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"These constraints shaped everything. Instead of reimagining the whole system, I focused on the changes that would have the biggest impact with the least structural upheaval.\"]]]"
+      },
+      "gF5lHaYLx": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system.webp",
+          "srcSet": "/assets/work/design-system.webp 512w,/assets/work/design-system.webp 1024w,/assets/work/design-system.webp 1920w",
+          "pixelWidth": 1920,
+          "pixelHeight": 1280,
+          "alt": "Design System project preview"
+        }
+      },
+      "lqwSGb8R9": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"Finding the Fix\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I started by mapping the entire 12-screen flow\u2014not just the UI, but how data moved between screens, where duplication happened, and where people got stuck. After analyzing support tickets and survey responses, three problems stood out:\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No sense of progress.\"]],[5,\" People couldn't tell where they were or what was left.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"No safety net\"]],[5,\". One wrong click and your work vanished.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"strong\",null,[5,\"Clunky information architecture\"]],[5,\". Screens were organized by database structure, not by how therapists actually think about documentation.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The clinical directors I interviewed described session notes as 'telling the story of what happened'\u2014context, observations, interventions, next steps. But the interface chopped that story into arbitrary fragments.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"So I focused on three fixes:\"]],[4,\"ol\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"A progress indicator that showed completed sections, current section, and what's remaining\u2014always visible, always clear.\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"Auto-save with real feedback. Not just saving in the background, but showing therapists exactly when their work was protected.\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"Consolidating screens from 12 to 7 by grouping related information the way therapists actually think about it, not the way the database happened to be structured.\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"All achievable within our constraints. No backend overhaul required.\"]]]"
+      },
+      "pAvQLahrh": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system.webp",
+          "srcSet": "/assets/work/design-system.webp 512w,/assets/work/design-system.webp 1024w,/assets/work/design-system.webp 1920w",
+          "pixelWidth": 1920,
+          "pixelHeight": 1080,
+          "alt": "Design System project preview"
+        }
+      },
+      "TrJ9IPIgM": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What Actually Happened\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I wireframed the new flow and tested it with our internal clinical expert and customer success team (who talked to therapists daily). That's where I caught my mistakes.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"For example: I'd grouped 'treatment goals' and 'session interventions' together because they seemed related. But therapists think about them at totally different points\u2014goals get reviewed before the session, interventions get documented after. Keeping them separate made more sense.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The auto-save design also evolved. My first version showed a brief 'Saved' notification that disappeared quickly. Beta testers said they didn't notice it and still felt anxious. I changed it to a persistent 'Last saved [time]' indicator that updated live. Small tweak, massive difference in confidence.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"We shipped to a small beta group first. The response was immediate\u2014therapists noticed the progress bar and auto-save within minutes. We adjusted some section labels based on feedback, then rolled it out to everyone.\"]]]"
+      },
+      "WLHhWaUUA": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system.webp",
+          "srcSet": "/assets/work/design-system.webp 512w,/assets/work/design-system.webp 1024w,/assets/work/design-system.webp 1920w",
+          "pixelWidth": 1920,
+          "pixelHeight": 1280,
+          "alt": "Design System project preview"
+        }
+      },
+      "MiaQVIA_j": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What Changed\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Documentation time dropped from 15-20 minutes to 7-10 minutes. Support tickets about lost work decreased by 78% in the first month. In a follow-up survey, 89% of therapists said the new system was easier or much easier than before.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"But my favorite feedback was qualitative\"]],[4,\"ul\",{\"dir\":\"auto\"},[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'This is exactly what I needed\u2014I can finally see where I am.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'I haven't lost a note since the update. Game changer.'\"]]],[4,\"li\",{\"data-preset-tag\":\"p\"},[4,\"p\",null,[5,\"'It actually feels like someone asked us what we needed.'\"]]]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Zero people requested to go back to the old version, which felt like the real success metric.\"]]]"
+      },
+      "w3odghtHA": {
+        "type": "responsiveimage",
+        "value": {
+          "src": "/assets/work/design-system.webp",
+          "srcSet": "/assets/work/design-system.webp 512w,/assets/work/design-system.webp 1024w,/assets/work/design-system.webp 1920w",
+          "pixelWidth": 1920,
+          "pixelHeight": 1127,
+          "alt": "Design System project preview"
+        }
+      },
+      "ynjzhZ6iu": {
+        "type": "richtext",
+        "value": "[1,[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I'd Do Differently\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I'd push harder for access to real users earlier. Working through intermediaries gave me valuable insights, but I missed nuances that only come from watching someone actually struggle with an interface. Even one shadowing session would have accelerated my understanding.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"I'd also document existing problems more systematically. I relied heavily on anecdotal feedback and support tickets, which worked\u2014but a proper heuristic evaluation would have given me clearer evidence when advocating for changes.\"]],[4,\"p\",{\"dir\":\"auto\"},[4,\"br\",{\"className\":\"trailing-break\"}]],[4,\"h4\",{\"dir\":\"auto\"},[5,\"What I Learned\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Strategic improvements beat perfect overhauls. I wanted to rebuild everything into a sleek single-page experience. But given our constraints, that wasn't realistic. The three focused changes we made\u2014progress visibility, auto-save, better IA\u2014delivered serious value without requiring a ground-up rebuild.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Mental models beat logic. What made sense to me (grouping related data) didn't always match how therapists thought. Validating assumptions with people who actually do the work saved me from shipping something technically correct but functionally wrong.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Invisible design builds trust. The 'Last saved' indicator wasn't technically necessary\u2014the system was auto-saving either way. But it transformed how people felt about the experience. Sometimes the most important design work is making invisible processes visible.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"This is sample content for portfolio development purposes. Replace with your actual case studies when ready.\"]]]"
+      }
+    }
+  }
+]

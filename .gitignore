@@ -31,3 +31,7 @@ lerna-debug.log*
 .idea/
 .vscode/
 *.local
+
+# Download cache and browser verification captures
+reference/source/
+reference/*.png

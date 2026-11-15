@@ -6,18 +6,18 @@
 - **Name**: Biradhwaj Senapati
 - **Role**: Senior Product Designer at Wozku
 - **Experience**: 5+ years designing enterprise SaaS, CRM, billing, fintech, and design systems for 500K+ users.
-- **Location**: Remote / Hybrid
+- **Location**: Bengaluru, KA
 - **Website**: https://biradhwaj.vercel.app/
 - **Contact**: biradhwajsenapati@gmail.com
 
 ## Selected Work
-- **Grid.Pe**: Fintech doorstep cash withdrawal product (0 to 1 mobile design).
+- **Grid.Pe**: Fintech prototype / product concept for doorstep cash delivery.
 - **eSIM CRM (Telna / Glowingbud)**: Enterprise SaaS platform for carrier-scale telecom eSIM operations.
 - **System Studio**: Design token and developer tools system (182 tokens, 18 primitives).
 - **Design System**: Scalable component foundations for digital experiences.
 
 ## Core Capabilities
-- Product UX & Interaction Design (Figma, Framer)
+- Product UX & Interaction Design (Figma, interactive prototyping)
 - Design Systems & Scalability (Tokens, React primitives)
 - Complex Flows & Dashboards (Enterprise SaaS, CRM, Billing)
 - Rapid Prototyping (Interactive web prototypes)
@@ -27,4 +27,4 @@
 - LinkedIn: https://www.linkedin.com/in/biradhwaj/
 - Behance: https://www.behance.net/biradhwaj
 - Dribbble: https://dribbble.com/biradhwaj
-- Résumé: https://drive.google.com/file/d/1vmCN-3V6yvaU9RH_SpEJwCxCOLiuTKEQ/view?usp=sharing
+- Résumé: https://biradhwaj.vercel.app/downloads/Biradhwaj-Senapati-Resume.pdf
