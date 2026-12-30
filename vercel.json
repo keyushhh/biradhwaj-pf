@@ -1,122 +1,6 @@
 {
   "trailingSlash": false,
-  "redirects": [
-    {
-      "source": "/blog",
-      "destination": "/journal",
-      "permanent": true
-    },
-    {
-      "source": "/play-ground",
-      "destination": "/playground",
-      "permanent": true
-    },
-    {
-      "source": "/test/careers",
-      "destination": "/about",
-      "permanent": true
-    },
-    {
-      "source": "/case-study/meridian-health",
-      "destination": "/case-study/gridpe",
-      "permanent": true
-    },
-    {
-      "source": "/case-study/stylebook",
-      "destination": "/case-study/esim-crm",
-      "permanent": true
-    },
-    {
-      "source": "/case-study/homestead",
-      "destination": "/case-study/system-studio",
-      "permanent": true
-    },
-    {
-      "source": "/case-study/north-light",
-      "destination": "/case-study/design-system",
-      "permanent": true
-    },
-    {
-      "source": "/blog/ideas-need-silence",
-      "destination": "/journal/designing-clear-fintech-flows",
-      "permanent": true
-    },
-    {
-      "source": "/journal/ideas-need-silence",
-      "destination": "/journal/designing-clear-fintech-flows",
-      "permanent": true
-    },
-    {
-      "source": "/blog/geometry-builds-trust",
-      "destination": "/journal/making-dense-crm-screens-readable",
-      "permanent": true
-    },
-    {
-      "source": "/journal/geometry-builds-trust",
-      "destination": "/journal/making-dense-crm-screens-readable",
-      "permanent": true
-    },
-    {
-      "source": "/blog/everyday-beauty",
-      "destination": "/journal/design-tokens-as-shared-language",
-      "permanent": true
-    },
-    {
-      "source": "/journal/everyday-beauty",
-      "destination": "/journal/design-tokens-as-shared-language",
-      "permanent": true
-    },
-    {
-      "source": "/blog/the-power-of-focus",
-      "destination": "/journal/prototyping-to-answer-questions",
-      "permanent": true
-    },
-    {
-      "source": "/journal/the-power-of-focus",
-      "destination": "/journal/prototyping-to-answer-questions",
-      "permanent": true
-    },
-    {
-      "source": "/blog/a-greener-workspace",
-      "destination": "/journal/useful-empty-and-error-states",
-      "permanent": true
-    },
-    {
-      "source": "/journal/a-greener-workspace",
-      "destination": "/journal/useful-empty-and-error-states",
-      "permanent": true
-    },
-    {
-      "source": "/blog/the-creative-desk",
-      "destination": "/journal/designing-for-real-constraints",
-      "permanent": true
-    },
-    {
-      "source": "/journal/the-creative-desk",
-      "destination": "/journal/designing-for-real-constraints",
-      "permanent": true
-    },
-    {
-      "source": "/blog/materials-and-memory",
-      "destination": "/journal/from-components-to-systems",
-      "permanent": true
-    },
-    {
-      "source": "/journal/materials-and-memory",
-      "destination": "/journal/from-components-to-systems",
-      "permanent": true
-    },
-    {
-      "source": "/blog/beyond-the-screen",
-      "destination": "/journal/reducing-handoff-drift",
-      "permanent": true
-    },
-    {
-      "source": "/journal/beyond-the-screen",
-      "destination": "/journal/reducing-handoff-drift",
-      "permanent": true
-    }
-  ],
+  "redirects": [],
   "rewrites": [
     {
       "source": "/about",
@@ -189,6 +73,14 @@
     {
       "source": "/journal/reducing-handoff-drift",
       "destination": "/journal/reducing-handoff-drift/index.html"
+    },
+    {
+      "source": "/case-study/photo-lab",
+      "destination": "/case-study/photo-lab/index.html"
+    },
+    {
+      "source": "/journal/designing-light-you-can-move",
+      "destination": "/journal/designing-light-you-can-move/index.html"
     }
   ]
 }

@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "content": "python3 scripts/compile-content.py"
+    "content": "python3 scripts/compile-content.py && python3 scripts/add-photo-lab.py && python3 scripts/finish.py"
   },
   "devDependencies": {
     "vite": "^6.2.0"

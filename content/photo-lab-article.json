@@ -1,0 +1,30 @@
+{
+  "id": "PhLabNote",
+  "slug": "designing-light-you-can-move",
+  "title": "Photo Lab: Designing Light You Can Move",
+  "date": "2026-12-30T00:00:00.000Z",
+  "image": "/assets/work/photo-lab.webp",
+  "sections": [
+    {
+      "heading": "Start with a familiar object",
+      "paragraphs": [
+        "Relighting a photograph is a technical problem, but nobody thinks about it that way. They think about a lamp: where it stands, where it points, how bright it is. Photo Lab, the photo editor I am designing and building, starts from that picture.",
+        "A light in the editor is something you pick up and move. Direction, reach and colour are visible on the photo itself, so the controls in the side panel confirm what you can already see. When the object on screen behaves like the object people know, there is much less to explain."
+      ]
+    },
+    {
+      "heading": "Give depth a second view",
+      "paragraphs": [
+        "A photo is flat, but a lamp is not. Seen from the front, a light close to the lens and a light at the back of the room can sit in exactly the same place. A number for distance is accurate and still hard to picture.",
+        "Turning the scene to an angle solved more than another control would have. The photo becomes a wall, the lamp stands away from it, and the distance is simply there to look at. The front view stays the place to work; the angle is there for the moments when depth is the question."
+      ]
+    },
+    {
+      "heading": "Be honest about what the software guessed",
+      "paragraphs": [
+        "Everything Photo Lab knows about a scene is an estimate made from one image. It finds people, objects and depth, and sometimes it is wrong. The interface has to leave room for that: name what was found, mark it on the picture, and preview a change before it is applied.",
+        "When filling a gap is likely to look rough, the editor says so before you commit. The original is never altered. The project is still in progress, and this is the principle I keep returning to: people will forgive a tool that is unsure, as long as it tells them."
+      ]
+    }
+  ]
+}

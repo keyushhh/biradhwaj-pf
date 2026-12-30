@@ -15,6 +15,7 @@
 - **eSIM CRM (Telna / Glowingbud)**: Enterprise SaaS platform for carrier-scale telecom eSIM operations.
 - **System Studio**: Design token and developer tools system (182 tokens, 18 primitives).
 - **Design System**: Scalable component foundations for digital experiences.
+- **Photo Lab** (work in progress): Browser-based photo editor for relighting, retouching and graphics. Live demo: https://photo-lab-omega.vercel.app/
 
 ## Core Capabilities
 - Product UX & Interaction Design (Figma, interactive prototyping)

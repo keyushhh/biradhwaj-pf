@@ -44,6 +44,7 @@ for a in A:
  old=oldrecords[a['id']]
  for key in ['uvjjJEyhK','yWi7i16Vm','k_PaFcQ4E']:
   replacements[old[key]['value']]=records[a['id']][key]['value']
+replacements['Open to contract work, full-time roles, and interesting conversations about hard design problems.']='Building a complex product? I take on senior design roles and select contract projects. Tell me what you’re working on.'
 replacements.update({'/blog':'/journal','/play-ground':'/playground','available for Q4 projects ots':'B2B, fintech & design systems','What dive into my work':'What drives my work',"I'm most energized by projects where I can dig into complex problems, collaborate with smart people, and ship things that genuinely improve someone's day.":'I design B2B products, fintech experiences, and systems that help teams build consistently. I work closely with product and engineering, from the first flow to the details in code.'})
 # Store a stable baseline so repeated compilation remains deterministic.
 BASE=ROOT/'reference/content-baseline';BASE.mkdir(exist_ok=True)

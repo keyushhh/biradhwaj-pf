@@ -30,7 +30,7 @@ function publicationRoutes(directory, homeFile) {
 export default defineConfig({
   appType: 'mpa',
   plugins: [{
-    name: 'nudge-static-routes',
+    name: 'static-routes',
     configureServer(server) {
       server.middlewares.use(publicationRoutes('public', resolve('index.html')));
     },

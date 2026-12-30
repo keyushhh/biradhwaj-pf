@@ -1,0 +1,68 @@
+{
+  "id": "PhLab7wQz",
+  "slug": "photo-lab",
+  "title": "Photo Lab",
+  "summary": "A browser-based photo editor for adding, moving and removing light after the picture is taken. Work in progress, with a live demo.",
+  "tags": ["Photo Editor", "Work in progress"],
+  "role": "Designer & Builder",
+  "scope": "Work in progress",
+  "focus": "Light, retouch & graphics",
+  "platform": "Web app",
+  "date": "2026-12-30",
+  "image": "/assets/work/photo-lab.webp",
+  "externalUrl": "https://photo-lab-omega.vercel.app/",
+  "linkText": "Try the live demo ↗",
+  "nextId": "Mu6zwzInn",
+  "sections": [
+    {
+      "heading": "Light, after the photograph",
+      "paragraphs": [
+        "Most photo editors change how bright a picture is. Photo Lab starts from a different question: what if you could place a lamp in the scene after the photo was taken, and have it behave as if it had always been there?",
+        "It brings tone and colour, retouching, lighting and graphics into one editor that runs in the browser. I am designing and building it as a personal product, and it is still in progress."
+      ]
+    },
+    {
+      "heading": "Place a light in the room, not on the screen",
+      "paragraphs": [
+        "Photo Lab estimates depth, people, objects and surfaces from a single picture. A light therefore has a position in space: it can stand in front of a person, or behind a flower so that it falls on the wall.",
+        "The interface has to make that third dimension easy to handle. Lights are dragged directly on the photo, and the view can be turned to an angle to see how far a lamp stands from the scene."
+      ]
+    },
+    {
+      "heading": "Show the result before changing anything",
+      "paragraphs": [
+        "Removing something from a photo is a risky moment. The people and objects that were found are listed by name, marked clearly on the picture, and previewed before the change is applied.",
+        "When a gap is hard to fill, the editor says so in plain words. The original photo is never changed, so every step can be taken back."
+      ]
+    },
+    {
+      "heading": "Let graphics belong to the photo",
+      "paragraphs": [
+        "Patterns and type can sit behind a person instead of on top of the whole image. Each layer has its own blend, placement and mask, and a mask can follow the people in the picture.",
+        "The controls keep one consistent shape across the editor: a list of what is in the photo, then the settings for whatever is selected. Lights and graphic layers work the same way."
+      ]
+    },
+    {
+      "heading": "Make the whole edit visible",
+      "paragraphs": [
+        "Flow shows an edit as connected panels, from the photo through its look, lights and grain to the result. It is a second way to read the same work, for when a stack of sliders stops being enough.",
+        "I recently reworked the layout around the photograph: it fills the space, the tools share one aligned bar, and all settings live in one place."
+      ]
+    },
+    {
+      "heading": "Where it stands",
+      "paragraphs": [
+        "The demo is open to try, with six sample photos and no sign-in. Importing your own photos works in the full version, which currently runs on a local machine.",
+        "Next, I am refining the phone layout and preparing the full version for hosting."
+      ]
+    }
+  ],
+  "gallery": [
+    { "field": "VgTI7GPgd", "src": "/assets/work/gallery/photo-lab/before-after.webp", "alt": "Photo Lab — A portrait split into before and after, with looks and tone controls" },
+    { "field": "gF5lHaYLx", "src": "/assets/work/gallery/photo-lab/studio-depth.webp", "alt": "Photo Lab — Studio turned to an angle, showing a lamp standing away from the photo" },
+    { "field": "pAvQLahrh", "src": "/assets/work/gallery/photo-lab/retouch.webp", "alt": "Photo Lab — A person marked for removal, before anything changes" },
+    { "field": "WLHhWaUUA", "src": "/assets/work/gallery/photo-lab/graphics-behind.webp", "alt": "Photo Lab — Contour lines drawn behind a person" },
+    { "field": "w3odghtHA", "src": "/assets/work/gallery/photo-lab/flow.webp", "alt": "Photo Lab — Flow, the edit as connected panels" },
+    { "field": "P6B5F5Hvc", "src": "/assets/work/gallery/photo-lab/inspiration.webp", "alt": "Photo Lab — Inspiration, a grid of ready-made starting points" }
+  ]
+}

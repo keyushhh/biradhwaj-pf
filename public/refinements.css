@@ -1,0 +1,88 @@
+/* Shift Grid.Pe's artwork left. */
+img[src$="/assets/work/gridpe.webp"] {
+  object-position: 55% center !important;
+}
+
+/* Keep biography portraits square, matching the original inline image slot. */
+p img[src$="/assets/work/portrait.webp"] {
+  width: 1em !important;
+  height: 1em !important;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Show complete case-study panels inside the original animated image frames. */
+img[src*="/assets/work/gallery/"] {
+  object-fit: contain !important;
+  object-position: center !important;
+}
+img[src*="/assets/work/gallery/gridpe/"] { background: #0b0b0b; }
+img[src*="/assets/work/gallery/esim-crm/"] { background: #041f17; }
+img[src*="/assets/work/gallery/design-system/"] { background: #f4f4f6; }
+img[src*="/assets/work/gallery/system-studio/"] { background: #fafbfa; }
+img[src*="/assets/work/gallery/photo-lab/"] { background: #000; }
+
+/* Photo Lab's live demo, as a button in the case study. */
+a[href^="https://photo-lab-omega.vercel.app"] {
+  display: inline-block;
+  padding: 12px 18px;
+  background: rgb(17, 18, 18);
+  color: #fff !important;
+  text-decoration: none !important;
+}
+a.live-demo { align-self: flex-start; font: 500 16px/1.4 Inter, sans-serif; }
+a[href^="https://photo-lab-omega.vercel.app"]:hover { background: rgb(46, 182, 125); color: rgb(17, 18, 18) !important; }
+a[href^="https://photo-lab-omega.vercel.app"]:focus-visible { outline: 2px solid rgb(0, 94, 217); outline-offset: 3px; }
+
+/* Home cards: the tags are plain words, and View project is the one folder. */
+#pj1 { --card: var(--token-1892785e-8581-4826-b411-015017430ad3, rgb(0, 94, 217)); --ink: rgb(17, 18, 18); }
+#pj2 { --card: rgb(17, 18, 18); --ink: #fff; }
+#pj3 { --card: var(--token-29f9695a-09e2-4c55-ace7-e9873233e207, rgb(254, 161, 37)); --ink: rgb(17, 18, 18); }
+#pj4 { --card: var(--token-e22e0fe6-83a6-4381-a625-c6f173619c49, rgb(230, 57, 155)); --ink: #fff; }
+#pj5 { --card: var(--token-5572d352-4df4-4ec3-ad7e-a66a084483f0, rgb(46, 182, 125)); --ink: rgb(17, 18, 18); }
+[id^="pj"] .framer-jethw .framer-30fysw { display: none; }
+[id^="pj"] .framer-jethw .framer-evvvbg { background: none !important; padding: 0; }
+[id^="pj"] .framer-jethw p { color: var(--ink) !important; }
+[id^="pj"] .framer-6wop43-container { display: flex; align-items: center; gap: 16px; }
+[id^="pj"] .framer-jethw { align-items: flex-end; }
+[id^="pj"] .framer-jethw > * > *, [id^="pj"] .framer-jethw .framer-evvvbg { height: 24px !important; min-height: 0; }
+[id^="pj"] .framer-jethw p { line-height: 24px !important; }
+[id^="pj"] .framer-6wop43-container::before { content: "/"; color: var(--ink); font: 400 16px/24px "DM Mono", monospace; }
+[id^="pj"] .framer-1nmyz7r-container { margin-top: 12px; }
+[id^="pj"] .framer-1nmyz7r-container a { height: auto !important; padding: 12px 16px !important; background: var(--ink) !important; overflow: visible; }
+[id^="pj"] .framer-1nmyz7r-container a::after { border: 0 !important; top: -12px; height: 13px; width: 50%; background: var(--ink); clip-path: polygon(0 0, calc(100% - 13px) 0, 100% 100%, 0 100%); }
+[id^="pj"] .framer-1nmyz7r-container a p { color: var(--card) !important; }
+[id^="pj"] .framer-1nmyz7r-container a svg, [id^="pj"] .framer-1nmyz7r-container a svg path { fill: var(--card); }
+[id^="pj"] .framer-1nmyz7r-container a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+
+/* Playground tools. */
+.play-ui { position: absolute; left: 0; right: 0; bottom: 20px; z-index: 300; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0 12px; pointer-events: none; cursor: auto; }
+.play-ui > * { pointer-events: auto; }
+.play-ui > [hidden], .play-pad[hidden] { display: none; }
+.play-hint { margin: 0; padding: 4px 10px; background: #fff; color: rgb(17, 18, 18); font: 500 14px/1.4 Inter, sans-serif; text-align: center; pointer-events: none; }
+.play-bar, .play-tray { display: flex; background: #fff; border: 1px solid rgb(17, 18, 18); }
+.play-ui button { min-width: 44px; height: 44px; margin: 0; padding: 0 16px; border: 0; background: none; color: rgb(17, 18, 18); font: 500 14px/1 "DM Mono", monospace; text-transform: uppercase; cursor: pointer; }
+.play-ui button + button { border-left: 1px solid rgb(198, 198, 199); }
+.play-ui button:hover:not(:disabled) { background: rgb(237, 237, 237); }
+.play-ui button:is([aria-pressed="true"], [aria-expanded="true"]) { background: rgb(55, 198, 244); }
+.play-ui button:disabled { color: rgb(118, 118, 120); cursor: default; }
+.play-ui button:focus-visible { outline: 2px solid rgb(0, 94, 217); outline-offset: -3px; }
+.play-tray button { padding: 0 8px; }
+.play-tray img { display: block; width: 30px; height: 30px; object-fit: contain; margin: auto; }
+.play-ink-pick::before { content: ""; display: block; width: 20px; height: 20px; margin: auto; border-radius: 50%; background: var(--c); }
+.play-pad { position: absolute; inset: 0; z-index: 200; cursor: crosshair; touch-action: none; }
+.play-ink { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; z-index: 20; pointer-events: none; }
+.play-ink path { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.play-mine { position: absolute; left: 0; top: 0; z-index: 30; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+img.play-mine { width: 100px; height: 100px; object-fit: contain; }
+.play-mine.held { cursor: grabbing; z-index: 40; }
+.play-mine:focus-visible { outline: 2px solid rgb(0, 94, 217); outline-offset: 4px; }
+.play-note { box-sizing: border-box; width: max-content; min-width: 90px; max-width: 280px; min-height: 52px; padding: 8px 12px; color: rgb(17, 18, 18); font: 400 32px/1.1 "Just me again down here", cursive; overflow-wrap: anywhere; white-space: pre-wrap; }
+.play-note[contenteditable="true"] { cursor: text; user-select: text; -webkit-user-select: text; outline: 2px solid rgb(17, 18, 18); }
+.play-note[contenteditable="true"]:empty::before { content: "Write something"; opacity: .6; }
+@media (max-width: 809px) {
+  .play-bar { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; max-width: 360px; }
+  .play-bar button { padding: 0 6px; }
+  .play-bar button:nth-child(4) { border-left: 0; }
+  .play-bar button:nth-child(n + 4) { border-top: 1px solid rgb(198, 198, 199); }
+}
